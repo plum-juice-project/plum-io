@@ -22,7 +22,7 @@ export default {
 
 <template>
   <!-- preview home page -->
-  <NuxtLink class="h-auto" :to="'/blog/' + article.title.replaceAll(' ', '_').toLowerCase()">
+  <NuxtLink class="h-auto" :to="article.link || '/blog/' + article.title.replaceAll(' ', '_').toLowerCase()">
     <div v-if="!extended" class="home-card13">
       <div class="home-image16">
         <!-- <img v-if="article.image" alt="image" src="/Characters/character-1.svg" class="home-image17" /> -->

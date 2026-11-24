@@ -14,7 +14,7 @@
     <div class="contatcs-content-socials">
       <h1 class="contacts-content-socials-title">Our socials</h1>
       <div class="mt-6 text-8xl w-full flex justify-center">
-        <UsefulLinks />
+        <UsefulLinks :linkedin="true" />
       </div>
     </div>
     <Divider color="white" vspace="30" />

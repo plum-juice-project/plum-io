@@ -27,18 +27,32 @@ import Sponsors from './Sponsors.vue';
                 <div class="footer-list1">
                     <h3 class="footer-heading">Site</h3>
                     <div class="footer-items1">
-                        <NuxtLink class="footer-link " to="/contacts">Contacts</NuxtLink>
-                        <NuxtLink class="footer-link " to="/blog">Blog</NuxtLink>
-                        <NuxtLink class="footer-link  unavaible" to="#roadmap">Roadmap</NuxtLink>
                         <NuxtLink class="footer-link " to="/">Home</NuxtLink>
+                        <NuxtLink class="footer-link " to="/partners">Partners</NuxtLink>
+                        <NuxtLink class="footer-link " to="/blog">Blog</NuxtLink>
+                        <NuxtLink class="footer-link " to="/contacts">Contacts</NuxtLink>
                     </div>
                 </div>
                 <div class="footer-list2">
-                    <h3 class="footer-heading">Project</h3>
+                    <h3 class="footer-heading">Competitions</h3>
                     <div class="footer-items2">
-                        <NuxtLink class="footer-link" to="/team">Team</NuxtLink>
+                        <NuxtLink class="footer-link" to="/competitions/scc-connect-26">SCC Connect 26</NuxtLink>
+                        <NuxtLink class="footer-link" to="/competitions/sbcc-26">SBCC 26</NuxtLink>
+                        <NuxtLink class="footer-link" to="/competitions/indyscc-25">IndySCC 25</NuxtLink>
+                    </div>
+                </div>
+                <div class="footer-list2">
+                    <h3 class="footer-heading">Projects</h3>
+                    <div class="footer-items2">
+                        <NuxtLink class="footer-link" to="/blog/a_scalable_raspberry_pi_cluster">Raspberry Pi Cluster</NuxtLink>
+                        <NuxtLink class="footer-link" to="/blog/we_really_did_it!">Hackathon</NuxtLink>
+                    </div>
+                </div>
+                <div class="footer-list2">
+                    <h3 class="footer-heading">Team</h3>
+                    <div class="footer-items2">
+                        <NuxtLink class="footer-link" to="/team">Founders</NuxtLink>
                         <NuxtLink class="footer-link" to="/competitive-team">Competitive Team</NuxtLink>
-                        <NuxtLink class="footer-link" to="/hackathon">Hackathon</NuxtLink>
                         <!-- <NuxtLink class="footer-link  unavaible" to="#footer">Licenses</NuxtLink> -->
                     </div>
                 </div>
@@ -68,8 +82,9 @@ import Sponsors from './Sponsors.vue';
 
 .footer-right {
     width: auto;
-    gap: var(--space-sixunits);
+    gap: var(--space-threeunits);
     display: flex;
+    flex-wrap: wrap;
     align-items: flex-start;
     flex-direction: row;
     color: #fff;
