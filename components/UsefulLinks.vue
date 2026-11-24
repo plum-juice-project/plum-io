@@ -13,7 +13,7 @@ export default {
 </script>
 
 <template>
-    <div class="grid gap-6 text-white" :class="linkedin ? 'grid-cols-6' : 'grid-cols-5 md:grid-cols-5 sm:grid-cols-2'">
+    <div class="flex flex-nowrap gap-4 text-white">
         <a v-if="linkedin" href="https://www.linkedin.com/company/plumjuice/" target="_blank" rel="noopener noreferrer">
             <Icon name="icons:mdi-linkedin" />
         </a>

@@ -17,12 +17,14 @@ export default {
     <div class="title-header-content">
       <div class="title-heading">
         <h2 class="title-header-title">HPC Competitive Team</h2>
-        <span class="title-paragraph">
-          Here to trailblaze the path to the most prestigious HPC-related competitions! 
-        </span>
+        <p class="title-paragraph blog-paragraph">
+          Here to trailblaze the path to the most prestigious HPC-related competitions!
+        </p>
       </div>
-      <div class="team-header-img">
-        <NuxtImg src="/computer-logo.png" class="fit_image" />
+      <div class="blog-heading2">
+        <div class="blog-content2 team-header-img">
+          <NuxtImg src="/computer-logo.png" alt="" />
+        </div>
       </div>
     </div>
   </section>
@@ -48,28 +50,8 @@ export default {
 </template>
 
 <style scoped>
-.team-header-img {
-    margin-left: 6em;
-}
-
-.title-header-title {
-    font-size: 2.5em !important;
-    font-weight: 600;
-    margin: 0 0 0.5em 0;
-}
-
-.title-paragraph, .title-paragraph-low {
-    color: white;
-    font-size: 1.75em !important;
-    margin: 0;
-    line-height: 2em;
-}
-
 .title-paragraph-low {
-    line-height: 1.5em;
-}
-
-.title-paragraph {
+    color: white;
     font-size: 1.75em !important;
     margin: 0;
     line-height: 1.5em;
@@ -77,10 +59,6 @@ export default {
 
 .title-heading {
     width: 100% !important;
-}
-
-.fit_image {
-    width: 90%;
 }
 
 .team-members-showcase {
@@ -99,5 +77,14 @@ export default {
 	font-weight: 600;
 	color: white;
 	margin: 0 0 0.5em 0;
+}
+
+@media (max-width: 767px) {
+    .title-paragraph-low {
+        font-size: 18px !important;
+        line-height: 27px;
+        text-align: left;
+        display: block;
+    }
 }
 </style>

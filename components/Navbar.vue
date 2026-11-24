@@ -124,7 +124,8 @@ export default {
 .home-navbar {
   width: 100%;
   display: flex;
-  max-width: 1440px;
+  padding-left: var(--space-threeunits);
+  padding-right: var(--space-threeunits);
   /* align-items: center;  */
   margin: var(--space-threeunits) 0 0 0;
   justify-content: space-between;
@@ -191,8 +192,6 @@ export default {
   .home-navbar {
     flex-wrap: wrap;
     align-items: center;
-    padding-left: var(--space-threeunits);
-    padding-right: var(--space-threeunits);
   }
 
   .nav-toggle {
@@ -214,6 +213,10 @@ export default {
     align-items: stretch;
     gap: var(--space-halfunit);
     padding: var(--space-oneunit) 0;
+  }
+
+  .nav-dropdown > .nav-link {
+    display: block;
   }
 
   .nav-dropdown-menu {

@@ -1,17 +1,39 @@
 ---
 title: "SBCC 26"
-description: "Short description of SBCC 26."
-date: "2026-01-01"
+description: "One sentence about it."
+date: "2027-01-01"
 ---
+
+Write the opening paragraph here. Text in **double stars** becomes bold, and a
+link looks like [this](https://example.com).
 
 ## About the competition
 
-Write here what SBCC 26 is.
+What the competition is, who organises it, and what the teams have to do.
 
-## Our team
+## The team
 
-Write here who took part.
+- **Name Surname**: role in the team
+- **Name Surname**: role in the team
+- **Name Surname**: role in the team
 
 ## Our experience
 
-Write here how it went.
+How it went, what you built, what you learned.
+
+<figure>
+    <img src="https://res.cloudinary.com/your-image-link.jpg" alt="Short description of the picture">
+    <figcaption>Caption shown under the picture</figcaption>
+</figure>
+
+### A smaller sub-section
+
+Optional: use ### for a sub-section inside a section.
+
+## Results
+
+> Optional highlighted box: a result, a ranking or a quote.
+
+## What's next
+
+What the team plans for the next edition.

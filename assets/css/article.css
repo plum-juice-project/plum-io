@@ -1,7 +1,13 @@
+/* the article page wrapper (only used in pages/[...slug].vue) spans the full
+   width, so every article gets the same column width however short it is */
+main {
+    width: 100%;
+}
+
 .doc-container {
     display: flex;
     justify-content: space-around;
-    max-width: 70%;
+    width: var(--page-width);
     margin: 0 auto;
     background-color: var(--background-100);
 }
@@ -185,12 +191,17 @@
     margin-top: 0.5em;
 }
 
+.doc-content figure a {
+    display: block;
+    width: 100%;
+}
+
 .doc-content figure img {
     margin: 0;
     align-items: center;
     justify-content: center;
     
-    width: 80%;
+    width: 100%;
     height: auto;
     border-radius: var(--radius-radius2);
 
@@ -237,8 +248,10 @@
 
 
 .plum-article-title{
+    display: block;
     font-size: 2.5em;
     font-weight: bold;
+    line-height: 1.2;
     margin-bottom: 2em;
     color: var(--yellow-card);
 }
@@ -248,12 +261,36 @@
 
 @media (max-width: 768px) {
     .doc-container {
+        width: var(--page-width-mobile);
         flex-direction: column;
     }
 
     .doc-content {
         width: 100%;
-        margin-top: 5em;
+        margin-top: var(--space-twounits);
+    }
+
+    .plum-article-title {
+        font-size: 2em;
+        margin-bottom: 1em;
+    }
+
+    .doc-content h1,
+    .doc-content h2,
+    .doc-content h3 {
+        line-height: 1.25;
+    }
+
+    .doc-content h1 {
+        font-size: 2em;
+    }
+
+    .doc-content h2 {
+        font-size: 1.6em;
+    }
+
+    .doc-content h3 {
+        font-size: 1.3em;
     }
 
     .doc-toc-container {

@@ -24,7 +24,6 @@
   <section class="home-description10">
     <div class="home-container4">
       <div class="home-card11">
-        <span class="home-bubble" />
         <div class="home-content12">
           <h2 class="home-header13">What are we aiming for?</h2>
           <span class="home-description10"

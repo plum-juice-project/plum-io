@@ -132,6 +132,20 @@ export default {
   .blog-card {
     width: 100%;
     grid-template-columns: 1fr;
+    padding: var(--space-oneandhalfunits);
+  }
+
+  .blog-content {
+    padding: var(--space-oneunit) 0 0 0;
+  }
+
+  .blog-title {
+    font-size: 1.5em;
+    line-height: 1.25;
+  }
+
+  .blog-caption {
+    font-size: 1em;
   }
 }
 

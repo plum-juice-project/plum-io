@@ -1,19 +1,23 @@
 <template>
-  <div class="contacts-header">
-    <h1 class="contacts-header-title">Contacts</h1>
-    <div class="contacts-header-content">
-      <span class="contacts-header-paragraph">
-        If you have any questions, please feel free to contact us.
-      </span>
-      <div class="contacts-header-img">
-        <NuxtImg src="/straw-plum.png" style="height: 60%"/>
+  <section class="title-header">
+    <div class="title-header-content">
+      <div class="title-heading">
+        <h2 class="title-header-title">Contacts</h2>
+        <p class="title-paragraph blog-paragraph">
+          If you have any questions, please feel free to contact us.
+        </p>
+      </div>
+      <div class="blog-heading2">
+        <div class="blog-content2 contacts-header-img">
+          <NuxtImg src="/straw-plum.png" alt="" />
+        </div>
       </div>
     </div>
-  </div>
+  </section>
   <div class="content-body contacts-content">
     <div class="contatcs-content-socials">
       <h1 class="contacts-content-socials-title">Our socials</h1>
-      <div class="mt-6 text-8xl w-full flex justify-center">
+      <div class="mt-6 text-4xl md:text-6xl lg:text-8xl w-full flex justify-center">
         <UsefulLinks :linkedin="true" />
       </div>
     </div>
@@ -38,52 +42,15 @@ export default {
 </script>
 
 <style>
-.contacts-header {
-  width: 100%;
-  display: grid;
-  gap: var(--space-threeunits);
-  max-width: 1440px;
-  align-items: flex-start;
-  padding-left: var(--space-fiveunits);
-  padding-right: var(--space-fiveunits);
-  flex-direction: column;
-
-  margin-top: 5em;
-
-  color: rgb(255, 255, 255);
-}
-
-.contacts-header-content {
-  display: flex;
-  justify-content: space-between;
-
-  gap: var(--space-sixunits);
-}
-
-.contacts-header-title {
-  font-size: 4.5em;
-  font-weight: 500;
-  letter-spacing: 2px;
-}
-
-.contacts-header-paragraph {
-  font-size: 2.5em;
-  line-height: 60px;
-}
-
-.contacts-header-img {
-  width: 300px;
-  height: 300px;
-
-  background-color: var(--yellow-card);
-
-  display: flex;
-  justify-content: end;
-  align-items: center;
-}
-
+/* the straw plum is square (the blog one is wide), so it is sized by height
+   and centred on the yellow block */
 .contacts-header-img img {
-  scale: 1.5;
+  display: block;
+  width: auto;
+  height: 12em;
+  scale: 1;
+  margin: 0 auto;
+  bottom: 3.2em;
 }
 
 .contacts-content {
@@ -128,29 +95,13 @@ export default {
   flex-direction: column;
 }
 
-@media (max-width: 768px) {
-  .contacts-header {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
-  }
 
-  .contacts-header-content {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
-  }
-
-  .contacts-header-paragraph {
+@media (max-width: 767px) {
+  .contacts-content-socials-title,
+  .contacts-content-form-title {
+    font-size: 32px;
+    letter-spacing: 0;
     text-align: center;
-    font-size: 1.5em;
-    line-height: 1.5em;
-  }
-
-  .contacts-header-img {
-    display: none;
   }
 }
 </style>

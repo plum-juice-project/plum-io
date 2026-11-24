@@ -3,13 +3,15 @@
         <div class="title-header-content">
             <div class="title-heading">
                 <h2 class="title-header-title">Team</h2>
-                <span class="title-paragraph">
+                <p class="title-paragraph blog-paragraph">
                     Meet the gang!
                     These are the cooks who made the Plum Juice.
-                </span>
+                </p>
             </div>
-            <div class="team-header-img">
-                <NuxtImg src="/drinkself-plum.png" />
+            <div class="blog-heading2">
+                <div class="blog-content2 team-header-img">
+                    <NuxtImg src="/drinkself-plum.png" alt="" />
+                </div>
             </div>
         </div>
     </section>
@@ -45,37 +47,4 @@ export default {
     margin-bottom: 4em;
 }
 
-.team-header-img {
-    width: 300px;
-    height: 300px;
-
-    margin-left: 12em;
-
-    display: flex;
-    background-color: var(--yellow-card);
-
-    border-radius: 50%;
-
-    justify-content: end;
-    align-items: center;
-}
-
-.team-header-img img {
-    width: 200px;
-    height: 200px;
-    scale: 1.5;
-    object-fit: cover;
-}
-
-@media (max-width: 1024px) {
-    .team-header-img {
-        margin-left: 0;
-    }
-}
-
-@media (max-width: 768px) {
-    .team-header-img {
-        display: none;
-    }
-}
 </style>
