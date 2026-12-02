@@ -1,14 +1,12 @@
 .home-hero {
     gap: var(--space-fiveunits);
-    width: 100%;
+    width: var(--page-width);
     display: flex;
     max-width: 1440px;
     align-items: center;
-    padding-top: var(--space-fourunits);
-    padding-left: var(--space-fiveunits);
-    padding-right: var(--space-fiveunits);
+    padding-top: var(--space-fiveunits);
     flex-direction: column;
-    padding-bottom: var(--space-sixunits);
+    padding-bottom: var(--space-fiveunits);
 }
 
 .home-heading10 {
@@ -25,7 +23,7 @@
     font-style: normal;
     text-align: center;
     font-weight: 500;
-    line-height: 1.5em;
+    line-height: 1.2em;
 }
 
 .home-caption10 {
@@ -38,9 +36,19 @@
 
 .home-buttons {
     gap: var(--space-threeunits);
-    display: flex;
+    display: grid;
+    /* two equal-width columns so the gap sits exactly on the page centre */
+    grid-template-columns: repeat(2, 1fr);
     align-items: center;
-    flex-direction: row;
+}
+
+.home-buttons > a {
+    text-align: center;
+}
+
+/* same hover as the Apply to join (.button) */
+.home-buttons .styled-link:hover {
+    opacity: 0.5;
 }
 
 ul.home-bullet-list {
@@ -53,8 +61,9 @@ ul.home-bullet-list li {
     position: relative;
     padding-left: 25px;
     margin-bottom: 10px;
-    font-size: var(--size-xsmall);
-    line-height: 1.6;
+    font-size: 22px;
+    line-height: 33px;
+    font-style: italic;
 
 }
 
@@ -72,13 +81,13 @@ ul.home-bullet-list li:before {
 }
 
 .home-container4 {
-    width: 100%;
+    width: var(--page-width);
     max-width: 1440px;
 
     display: grid;
-    align-items: center;
+    align-items: start;
     flex-direction: row;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
 .home-card11 {
@@ -86,12 +95,10 @@ ul.home-bullet-list li:before {
     display: flex;
     align-items: right;
     flex-direction: column;
-    width: fit-content;
+    width: 100%;
 
-    padding-top: var(--space-sixunits);
-    padding-left: var(--space-fourunits);
-    padding-right: var(--space-fiveunits);
-    padding-bottom: var(--space-fourunits);
+    padding: var(--space-fiveunits) var(--space-threeunits);
+    padding-top: var(--space-fourunits);
 
     background-color: var(--plum-purple-900);
 }
@@ -108,14 +115,16 @@ ul.home-bullet-list li:before {
 .home-description11 {
     width: auto;
     height: 100%;
-    margin: auto;
+    margin: 0 auto;
+    /* card padding + title height + gap, so this text starts level with the card text */
+    padding-top: calc(var(--space-fourunits) + 72px + var(--space-oneunit));
 
     display: flex;
 
-    gap: var(--space-fiveunits);
+    gap: var(--space-threeunits);
 
     padding-left: var(--space-fiveunits);
-    padding-right: var(--space-fiveunits);
+    padding-right: 0;
     align-items: flex-start;
     flex-direction: column;
     flex: 1;
@@ -132,6 +141,11 @@ ul.home-bullet-list li:before {
     font-size: var(--size-xsmall);
 }
 
+.home-content12 .home-description10 {
+    font-size: 22px;
+    line-height: 33px;
+}
+
 .home-bubble {
     width: 60px;
     height: 60px;
@@ -146,15 +160,15 @@ ul.home-bullet-list li:before {
 
 .home-paragraph1 {
     color: #ffffff;
-    font-size: 40px;
-    line-height: 60px;
+    font-size: 22px;
+    line-height: 33px;
 
 }
 
 .home-paragraph2 {
     color: rgb(255, 255, 255);
-    font-size: 40px;
-    line-height: 60px;
+    font-size: 22px;
+    line-height: 33px;
 
     font-style: italic;
 }
@@ -184,19 +198,20 @@ ul.home-bullet-list li:before {
 
 .home-header13 {
     color: rgb(0, 0, 0);
-    font-size: 52px;
+    /* stays on one line: 48px, shrinking only when the half-width box is too narrow */
+    font-size: min(48px, calc((35vw - 96px) / 12));
+    line-height: 72px;
+    white-space: nowrap;
     font-style: normal;
     font-weight: 500;
 }
 
 .home-collection {
     gap: var(--space-twounits);
-    width: 100%;
+    width: var(--page-width);
     display: flex;
     max-width: 1440px;
     align-items: flex-start;
-    padding-left: var(--space-fiveunits);
-    padding-right: var(--space-fiveunits);
     flex-direction: column;
     padding-bottom: 60px;
 }
@@ -221,14 +236,15 @@ ul.home-bullet-list li:before {
 
 .home-header15 {
     color: rgb(255, 255, 255);
-    font-size: 72px;
+    font-size: 48px;
     font-weight: 500;
     letter-spacing: 2px;
 }
 
 .home-header16 {
     color: rgb(255, 255, 255);
-    font-size: 32px;
+    font-size: 22px;
+    line-height: 33px;
     font-style: italic;
 }
 
@@ -236,9 +252,14 @@ ul.home-bullet-list li:before {
     gap: var(--space-twounits);
     width: 100%;
     display: grid;
-    align-items: flex-start;
+    /* every card in a row gets the same height */
+    align-items: stretch;
     flex-direction: column;
     grid-template-columns: repeat(4, 1fr);
+}
+
+.home-main4 .home-card13 {
+    height: 100%;
 }
 
 .home-roadmap {
@@ -292,22 +313,31 @@ ul.home-bullet-list li:before {
         grid-template-columns: repeat(2, 1fr);
     }
 
-    .home-card11 {
-        scale: 0.8;
-    }
-
     .home-container4 {
         grid-template-columns: repeat(1, 1fr);
+    }
+
+    .home-description11 {
+        padding-top: 0;
+        padding-left: 0;
+    }
+
+    .home-header13 {
+        font-size: min(48px, calc((70vw - 96px) / 12));
     }
 
 
 }
 
 @media(max-width: 767px) {
+    .home-hero,
+    .home-container4,
+    .home-collection {
+        width: var(--page-width-mobile);
+    }
+
     .home-hero {
         padding-top: var(--space-threeunits);
-        padding-left: var(--space-oneandhalfunits);
-        padding-right: var(--space-oneandhalfunits);
         padding-bottom: var(--space-twounits);
     }
 
@@ -339,19 +369,16 @@ ul.home-bullet-list li:before {
     }
 
     .home-description11 {
-        gap: var(--space-threeunits);
-        padding-left: var(--space-threeunits);
-        padding-right: var(--space-threeunits);
+        gap: var(--space-twounits);
+        margin-top: var(--space-twounits);
     }
 
-    .home-paragraph1 {
-        font-size: 20px;
-        line-height: 30px;
-    }
-
-    .home-paragraph2 {
-        font-size: 20px;
-        line-height: 30px;
+    .home-paragraph1,
+    .home-paragraph2,
+    .home-content12 .home-description10,
+    ul.home-bullet-list li {
+        font-size: 18px;
+        line-height: 27px;
     }
 
     .home-card11 {
@@ -368,14 +395,14 @@ ul.home-bullet-list li:before {
 
     .home-header13 {
         font-size: 24px;
+        line-height: normal;
+        white-space: normal;
     }
 
 
 
     .home-collection {
         gap: var(--space-fourunits);
-        padding-left: var(--space-oneandhalfunits);
-        padding-right: var(--space-oneandhalfunits);
     }
 
     .home-content14 {
@@ -414,6 +441,11 @@ ul.home-bullet-list li:before {
 }
 
 @media(max-width: 479px) {
+    .home-buttons {
+        grid-template-columns: 1fr;
+        gap: var(--space-oneandhalfunits);
+    }
+
     .home-main4 {
         grid-template-columns: repeat(1, 1fr);
     }

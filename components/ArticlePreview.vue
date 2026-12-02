@@ -22,7 +22,7 @@ export default {
 
 <template>
   <!-- preview home page -->
-  <NuxtLink class="h-auto" :to="'/blog/' + article.title.replaceAll(' ', '_').toLowerCase()">
+  <NuxtLink class="h-auto" :to="article.link || '/blog/' + article.title.replaceAll(' ', '_').toLowerCase()">
     <div v-if="!extended" class="home-card13">
       <div class="home-image16">
         <!-- <img v-if="article.image" alt="image" src="/Characters/character-1.svg" class="home-image17" /> -->
@@ -132,6 +132,20 @@ export default {
   .blog-card {
     width: 100%;
     grid-template-columns: 1fr;
+    padding: var(--space-oneandhalfunits);
+  }
+
+  .blog-content {
+    padding: var(--space-oneunit) 0 0 0;
+  }
+
+  .blog-title {
+    font-size: 1.5em;
+    line-height: 1.25;
+  }
+
+  .blog-caption {
+    font-size: 1em;
   }
 }
 

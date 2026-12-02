@@ -6,6 +6,13 @@
     </div>
     <div class="home-buttons">
       <a
+        href="https://docs.google.com/forms/d/e/1FAIpQLSfyH3hk52BLUWT7mMAJ2KUUHsrtVlIbO-17iE3hdhNr-XBVRA/viewform"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="button"
+        >Apply to join</a
+      >
+      <a
         href="https://github.com/plum-juice-project"
         target="_blank"
         rel="noopener noreferrer"
@@ -17,7 +24,6 @@
   <section class="home-description10">
     <div class="home-container4">
       <div class="home-card11">
-        <span class="home-bubble" />
         <div class="home-content12">
           <h2 class="home-header13">What are we aiming for?</h2>
           <span class="home-description10"

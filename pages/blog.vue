@@ -3,13 +3,13 @@
         <div class="title-header-content">
             <div class="title-heading">
                 <h2 class="title-header-title">Blog</h2>
-                <p class="title-paragraph">
+                <p class="title-paragraph blog-paragraph">
                     Yes, we have a blog. It's a place where we share our thoughts, ideas, and experiences.
                 </p>
             </div>
             <div class="blog-heading2">
-                <div class="blog-content2">
-                    <NuxtImg src="/double-plum.png" alt="" />
+                <div class="blog-content2 team-header-img">
+                    <NuxtImg src="/hello-world-worm.png" alt="" />
                 </div>
             </div>
         </div>
@@ -87,24 +87,6 @@ export default {
 </script>
 
 <style>
-.blog-content2 {
-    height: 8em;
-    width: 35em;
-
-    margin-top: 5em;
-
-    overflow-y: visible;
-    background-color: var(--yellow-card);
-}
-
-.blog-content2 img {
-    scale: 0.8;
-    width: inherit;
-
-    position: relative;
-    bottom: 9em;
-}
-
 .blog-list {
     display: flex;
     justify-content: space-between;
@@ -187,19 +169,11 @@ export default {
         width: 100%;
     }
 
-    .blog-heading2 {
-        display: none;
-    }
-
     .title-header-content {
         grid-template-columns: 1fr;
     }
 
-    .blog-paragraph {
-        margin-top: 1em;
-        font-size: 1.5em;
-        line-height: 1.5em;
-    }
+
 
 
 }

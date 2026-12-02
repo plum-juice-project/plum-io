@@ -2,12 +2,21 @@
 export default {
     name: 'UsefulLinks',
     components: {
+    },
+    props: {
+        linkedin: {
+            type: Boolean,
+            default: false
+        }
     }
 }
 </script>
 
 <template>
-    <div class="grid grid-cols-5 md:grid-cols-5 sm:grid-cols-2 gap-6 text-white">
+    <div class="flex flex-nowrap gap-4 text-white">
+        <a v-if="linkedin" href="https://www.linkedin.com/company/plumjuice/" target="_blank" rel="noopener noreferrer">
+            <Icon name="icons:mdi-linkedin" />
+        </a>
         <a href="https://github.com/plum-juice-project" target="_blank" rel="noopener noreferrer">
             <Icon name="icons:mdi-github" />
         </a>

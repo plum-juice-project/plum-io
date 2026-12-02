@@ -61,6 +61,9 @@
   --space-oneunit: 16px;
   --space-halfunit: 8px;
   --ach-container-width: 350px;
+  /* shared page content width, used by every page section */
+  --page-width: 70%;
+  --page-width-mobile: 90%;
 }
 
 body {
@@ -78,13 +81,12 @@ mark {
 
 .title-header {
   gap: var(--space-fiveunits);
-  width: 100%;
-  width: 60%;
+  width: var(--page-width);
   margin-top: 5em;
 }
 
 .content-body {
-  width: 60%;
+  width: var(--page-width);
   margin-top: var(--space-sixunits);
 }
 
@@ -103,6 +105,7 @@ mark {
   font-size: 4.5em;
   font-weight: 500;
   letter-spacing: 2px;
+  line-height: 1.2;
 }
 
 .title-paragraph {
@@ -111,7 +114,54 @@ mark {
   line-height: 60px;
 }
 
+/* page hero picture (yellow block with a plum on it) and intro text,
+   shared by the Blog and Contacts pages */
+.blog-content2 {
+  height: 5.6em;
+  width: 24.5em;
+
+  margin-top: 3.5em;
+
+  overflow-y: visible;
+  background-color: var(--yellow-card);
+}
+
+.blog-content2 img {
+  scale: 0.8;
+  width: inherit;
+
+  position: relative;
+  bottom: 6.3em;
+}
+
+.blog-paragraph {
+  font-size: 22px;
+  line-height: 33px;
+}
+
+/* Team and Competitive Team pictures are not wide like the blog one,
+   so they are sized by height and centred on the yellow block */
+.blog-content2.team-header-img img {
+  display: block;
+  width: auto;
+  height: 12em;
+  scale: 1;
+  margin: 0 auto;
+  /* centred on the yellow block, overlapping above and below like the blog plums */
+  bottom: 3.2em;
+}
+
 @media(max-width: 767px) {
+  .blog-heading2 {
+    display: none;
+  }
+
+  .blog-paragraph {
+    margin-top: 1em;
+    font-size: 20px;
+    line-height: 30px;
+  }
+
   .title-header-content {
     grid-template-columns: 1fr;
   }
@@ -129,13 +179,15 @@ mark {
     text-align: center;
   }
 
+  .title-header,
   .content-body {
-    width: 90%;
+    width: var(--page-width-mobile);
   }
 
-  .title-paragraph {
-    font-size: 1.5em;
-    line-height: 40px;
+  .title-paragraph,
+  .title-paragraph.blog-paragraph {
+    font-size: 20px;
+    line-height: 30px;
   }
 }
 
